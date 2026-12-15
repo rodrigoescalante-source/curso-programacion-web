@@ -1,0 +1,30 @@
+h1 {
+  color: blue;
+  background-color: red;
+  text-transform: uppercase; /* Convierte el texto a mayúsculas */
+  text-align: center; /* Centra el texto horizontalmente */
+  text-shadow: 2px 2px 5px gray; /* Agrega una sombra al texto */
+}
+h2 {
+  font-family: Arial, sans-serif; /* Cambia la fuente del texto */
+  color: green;
+  font-size: 35px; /* Cambia el tamaño de la fuente */
+  background-color: lightgreen;
+}
+p {
+  color: red;
+}
+.destacados {
+  font-weight: bold; /* Hace que el texto sea negrita */
+  color: orange;
+  font-style: italic; /* Hace que el texto sea cursiva */
+}
+#caja {
+  background-color: lightpink;
+  width: 300px; /* Cambia el ancho del elemento */
+  border: 5px solid black; /* Agrega un borde alrededor del elemento */
+  padding: 20px; /* Agrega espacio interno alrededor del contenido */
+  box-sizing: border-box; /* Incluye el padding y el borde en el ancho total del elemento */
+  margin-left: 100px; /* Agrega espacio externo a la izquierda del elemento */
+  box-shadow: 10px 10px 5px rgb(28, 28, 28); /* Agrega una sombra al elemento */
+}

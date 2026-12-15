@@ -1,0 +1,77 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eef2f7;
+  color: #333333;
+  margin: 20px;
+}
+
+.encabezado {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+h1 {
+  color: #1f3a5f;
+  margin-bottom: 5px;
+}
+
+h2 {
+  color: #1f3a5f;
+}
+
+.nombre {
+  color: #4a6fa5;
+  margin-top: 0;
+}
+
+.fila {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.caja {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 250px;
+  background-color: white;
+  border: 2px solid #4a6fa5;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.centrado {
+  justify-content: center;
+  align-items: center;
+}
+
+.hobbies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+}
+
+.hobbies li {
+  background-color: #dce6f2;
+  color: #1f3a5f;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+img {
+  width: 100%;
+  height: auto;
+}
+
+a {
+  color: #4a6fa5;
+  font-weight: bold;
+}
